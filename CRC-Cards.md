@@ -1,1 +1,132 @@
-Initial
+### Entrant
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Join or leave an Event WaitingList | WaitingList |
+| View and filter Events that are open for registration | Event |
+| Receive lottery results | NotificationManager |
+| Accept or decline an invite for an Event | EventRegistration |
+| Create, update, or delete their own UserProfile | UserProfile |
+| Be identified from device credentials | DeviceIdentity | 
+
+
+
+
+### Organizer
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Create an Event or Event series | Event |
+| Upload and update a PosterImage for their Event | PosterImage |
+| View and update an Event WaitingList  | WaitingList |
+| Run sampling or draw a replacement Entrant for an Event from its WaitingList | LotteryManager |
+| View, cancel, or export an Event's chosen Entrants | EventRegistration |
+| Send Event notifications | NotificationManager | 
+
+
+
+
+### Administrator
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| View and remove Events | Event |
+| View and remove UserProfiles | UserProfile |
+| View and remove PosterImages | PosterImage |
+| View and remove Organizers | Organizer |
+| Review notifications | NotificationManager | 
+
+
+
+
+
+### UserProfile
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| |
+
+
+
+
+### DeviceIdentity
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Identify an Entrant using their device | Entrant |
+| Link a device ID to a UserProfile | UserProfile | 
+
+
+
+
+### Event
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| |
+
+
+
+
+### WaitingList
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| |
+
+
+
+
+### LotteryManager
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| |
+
+
+
+
+### EventRegistration
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| |
+
+
+
+
+### NotificationManager
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| |
+
+
+
+
+### QRCodeService
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Generate QR codes for each Event | Event |
+| Decode scanned QR codes and navigate an Entrant to the Event details | Entrant |
+
+
+
+
+### PosterImage
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Be created or updated by the Organizer | Organizer |
+| Represent poster data for an event | Event |
+
+
+
+
+### GeoVerification
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Verify the location and Entrant is joining an Event from | DeviceIdentity |
+| Be enabled or disabled for an Event | Event |
