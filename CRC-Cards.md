@@ -44,7 +44,9 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| |
+| Store, update, and delete personal information | DeviceIdentity |
+| Know notification settings | NotificationManager|
+| History of event participation | EventRegistration| 
 
 
 
@@ -63,7 +65,7 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| |
+| Store eent details (name, description, schedule, capacity, registration period) | Organizer | 
 
 
 
@@ -72,7 +74,9 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| |
+| Add and remove entrants to/from event waiting lists | UserProfile | 
+| Maintain total set of interested entrants | Event |
+|  | |
 
 
 
