@@ -89,7 +89,11 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| |
+| Select a random set of entrants from an event waiting list based on event capacity and draw size | WaitingList, Event |
+| Create and update invitation outcomes (invited, not selected, replacement invited) | EventRegistration |
+| Trigger replacement draws when a selected entrant declines or is cancelled | EventRegistration, WaitingList |
+| Enforce lottery rules and constraints (e.g., registration window closed before drawing) | Event |
+| Provide draw results for organizer views and exports | EventRegistration, Organizer |
 
 
 
@@ -98,7 +102,11 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| |
+| Record invitation status for entrants (invited, accepted, declined, expired, cancelled) | UserProfile, Event |
+| Allow entrants to accept or decline invitations within the registration period | UserProfile, Event |
+| Promote accepted entrants to the final enrolled/attendee list | Event |
+| Record cancellations and expose them for replacement draws | LotteryManager |
+| Provide final lists for organizer monitoring and CSV export (invited, accepted, cancelled) | Organizer, Event |
 
 
 
@@ -107,7 +115,11 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| |
+| Notify entrants of lottery outcomes (selected, not selected, replacement selected) | LotteryManager, UserProfile |
+| Notify entrants of invitation updates (accepted confirmation, decline confirmation, cancellation) | EventRegistration, UserProfile |
+| Respect entrant notification preferences (opt out / allowed) | UserProfile |
+| Log notifications for administrator review and auditing | Administrator |
+| Send organizer-initiated messages to entrant groups (all, selected, cancelled) | Organizer, EventRegistration |
 
 
 
