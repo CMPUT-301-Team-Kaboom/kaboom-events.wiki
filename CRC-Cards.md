@@ -67,6 +67,7 @@
 |------------------|---------------|
 | Store event details (name, description, schedule, capacity, registration period) | Organizer | 
 | Associate and manage an event waiting list | WaitingList |
+| Associate an event poster image | PosterImage |
 | Define eligibility and registration constraints (dates, capacity, geolocation) | GeoVerification |
 | Provide event data for QR code generation and event views | QRCodeService |
 | Track accepted and registered entrants | EventRegistration |
