@@ -65,7 +65,11 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Store eent details (name, description, schedule, capacity, registration period) | Organizer | 
+| Store event details (name, description, schedule, capacity, registration period) | Organizer | 
+| Associate and manage an event waiting list | WaitingList |
+| Define eligibility and registration constraints (dates, capacity, geolocation) | GeoVerification |
+| Provide event data for QR code generation and event views | QRCodeService |
+| Track accepted and registered entrants | EventRegistration |
 
 
 
@@ -75,9 +79,9 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Add and remove entrants to/from event waiting lists | UserProfile | 
-| Maintain total set of interested entrants | Event |
-|  | |
-
+| Maintain an ordered set of interested entrants | Event |
+|  Provide entrant pool data for lottery sampling | LotteryManager |
+| Report total entrant count and waiting list status | Event |
 
 
 
