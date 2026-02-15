@@ -90,11 +90,11 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Select a random set of entrants from an event waiting list based on event capacity and draw size | WaitingList, Event |
-| Create and update invitation outcomes (invited, not selected, replacement invited) | EventRegistration |
-| Trigger replacement draws when a selected entrant declines or is cancelled | EventRegistration, WaitingList |
-| Enforce lottery rules and constraints (e.g., registration window closed before drawing) | Event |
-| Provide draw results for organizer views and exports | EventRegistration, Organizer |
+| Select a set of entrants from an event waiting list (event capacity, draw size) | WaitingList |
+| Create and update invitation for selected entrants (invited, not selected, replacement invited) | EventRegistration |
+| Select replacement entrant when someone declines or cancels | EventRegistration, WaitingList |
+| Ensrue the lottery is only run when registration is closed | Event |
+| Provide draw results to organizer | Organizer |
 
 
 
