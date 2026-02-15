@@ -103,11 +103,11 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Record invitation status for entrants (invited, accepted, declined, expired, cancelled) | UserProfile, Event |
-| Allow entrants to accept or decline invitations within the registration period | UserProfile, Event |
-| Promote accepted entrants to the final enrolled/attendee list | Event |
-| Record cancellations and expose them for replacement draws | LotteryManager |
-| Provide final lists for organizer monitoring and CSV export (invited, accepted, cancelled) | Organizer, Event |
+| Track invitation status for entrants (invited, accepted, declined, cancelled) | UserProfile, Event |
+| Allow entrants to accept or decline invitations within the registration period | UserProfile |
+| Add accepted entrants to the final event attendee list | Event |
+| Record cancellations so replacements can be drawn | LotteryManager |
+| Provide registration lists to organizers (invited, accepted, cancelled) | Organizer |
 
 
 
@@ -116,11 +116,11 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Notify entrants of lottery outcomes (selected, not selected, replacement selected) | LotteryManager, UserProfile |
-| Notify entrants of invitation updates (accepted confirmation, decline confirmation, cancellation) | EventRegistration, UserProfile |
+| Notify entrants of lottery results (selected, not selected, replacement selected) | LotteryManager, UserProfile |
+| Notify entrants of invitation and registration updates (accepted confirmation, decline confirmation, cancellation) | EventRegistration, UserProfile |
 | Respect entrant notification preferences (opt out / allowed) | UserProfile |
-| Log notifications for administrator review and auditing | Administrator |
-| Send organizer-initiated messages to entrant groups (all, selected, cancelled) | Organizer, EventRegistration |
+| Log notifications for administrator review | Administrator |
+| Send organizer-initiated messages to entrant groups (all, selected, cancelled) | Organizer |
 
 
 
