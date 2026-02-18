@@ -91,8 +91,9 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Select a set of Entrants from an Event WaitingList (event capacity, draw size) | WaitingList |
-| Create and update invitation for selected Entrants (invited, not selected, replacement invited) | EventRegistration |
-| Select replacement Entrant when someone declines or cancels | EventRegistration, WaitingList |
+| Creates EventRegistration to store invited Entrant statuses 
+| EventRegistration |
+| Draw replacement Entrant when someone declines or cancels | EventRegistration, WaitingList |
 | Ensure the lottery is only run when registration is closed | Event |
 | Provide draw results to Organizer | Organizer |
 
