@@ -135,12 +135,12 @@
 
 
 
-### PosterImage
+### PosterImageHandler
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Be created or updated by the Organizer | Organizer |
-| Represent poster data for an event | Event |
+| Upload/Create/Delete poster assets | Organizer |
+| Only allow Admins/organizers to edit the poster Image| Organizer, Administrator, Event |
 
 
 
@@ -149,5 +149,5 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Verify the location and Entrant is joining an Event from | DeviceIdentity |
+| Verify the location, and Entrant is joining an Event from | DeviceIdentity |
 | Be enabled or disabled for an Event | Event |
