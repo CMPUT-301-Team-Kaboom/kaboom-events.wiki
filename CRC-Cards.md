@@ -17,7 +17,7 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Create an Event or Event series | Event |
-| Upload and update a PosterImage for their Event | PosterImage |
+| Upload and update a PosterImage for their Event | PosterImageHandler |
 | View and update an Event WaitingList  | WaitingList |
 | Run sampling or draw a replacement Entrant for an Event from its WaitingList | LotteryManager |
 | View, cancel, or export an Event's chosen Entrants | EventRegistration |
@@ -32,7 +32,7 @@
 |------------------|---------------|
 | View and remove Events | Event |
 | View and remove UserProfiles | UserProfile |
-| View and remove PosterImages | PosterImage |
+| View and remove PosterImages | PosterImageHandler |
 | View and remove Organizers | Organizer |
 | Review notifications | NotificationManager | 
 
@@ -67,7 +67,7 @@
 |------------------|---------------|
 | Store Event details (name, description, schedule, capacity, registration period) | Organizer | 
 | Associate and manage an Event WaitingList | WaitingList |
-| Associate an Event PosterImage | PosterImage |
+| Request Poster updates/deletes | PosterImageHandler |
 | Define eligibility and registration constraints (dates, capacity, geolocation) | GeoVerification |
 | Provide Event data for QR code generation and Event views | QRCodeService |
 | Track accepted and registered Entrants | EventRegistration |
