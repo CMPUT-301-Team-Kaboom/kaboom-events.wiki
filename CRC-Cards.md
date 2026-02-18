@@ -2,11 +2,11 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Join or leave an Event WaitingList | WaitingList |
+| Join or leave an Event WaitingList | WaitingList, UserProfile |
 | View and filter Events that are open for registration | Event |
 | Receive lottery results | NotificationManager |
 | Accept or decline an invite for an Event | EventRegistration |
-| Create, update, or delete their own UserProfile | UserProfile |
+| Manage their own UserProfile (create, update, delete) | UserProfile |
 | Be identified from device credentials | DeviceIdentity | 
 
 
@@ -17,9 +17,9 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Create an Event or Event series | Event |
-| Upload and update a PosterImage for their Event | PosterImageHandler |
+| Upload and update a poster image for their Event | PosterImageHandler |
 | View and update an Event WaitingList  | WaitingList |
-| Run sampling or draw a replacement Entrant for an Event from its WaitingList | LotteryManager |
+| Run sampling or draw a replacement Entrant for an Event from its WaitingList | LotteryManager, EventRegistration, WaitingList |
 | View, cancel, or export an Event's chosen Entrants | EventRegistration |
 | Send Event notifications | NotificationManager | 
 
@@ -32,9 +32,9 @@
 |------------------|---------------|
 | View and remove Events | Event |
 | View and remove UserProfiles | UserProfile |
-| View and remove PosterImages | PosterImageHandler |
+| View and remove poster images | PosterImageHandler |
 | View and remove Organizers | Organizer |
-| Review notifications | NotificationManager | 
+| Review notifications sent in app| NotificationManager | 
 
 
 
@@ -45,8 +45,8 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Store, update, and delete personal information | DeviceIdentity |
-| Know notification settings | NotificationManager|
-| History of event participation | EventRegistration| 
+| Know notification settings | NotificationManager |
+| Track history of Event participation | EventRegistration | 
 
 
 
@@ -65,10 +65,10 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Store Event details (name, description, schedule, capacity, registration period) | Organizer | 
-| Associate and manage an Event WaitingList | WaitingList |
-| Request Poster updates/deletes | PosterImageHandler |
+| Store details (name, description, schedule, capacity, registration period) | Organizer | 
 | Define eligibility and registration constraints (dates, capacity, geolocation) | GeoVerification |
+| Own and manage an Event WaitingList | WaitingList |
+| Request poster images | PosterImageHandler |
 | Provide Event data for QR code generation and Event views | QRCodeService |
 | Track accepted and registered Entrants | EventRegistration |
 
@@ -79,10 +79,12 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Add and remove Entrants to/from event WaitingLists | UserProfile | 
-| Maintain an ordered set of interested Entrants | Event |
-| Provide Entrant pool data for lottery sampling | LotteryManager |
+| Add and remove Entrants to and from Event WaitingLists | UserProfile | 
+| Maintain an ordered collection of interested Entrants | Event |
 | Report total Entrant count and WaitingList status | Event |
+| Provide Entrant pool data for lottery sampling | LotteryManager |
+| Be provided to NotificationManager to send out notifications when Entrant joins or leaves a WaitingList | NotificationManager |
+
 
 
 
