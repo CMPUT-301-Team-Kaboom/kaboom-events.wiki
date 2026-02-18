@@ -116,8 +116,7 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Notify Entrants of lottery results (selected, not selected, replacement selected) | LotteryManager, UserProfile |
-| Notify Entrants of invitation and registration updates (accepted confirmation, decline confirmation, cancellation) | EventRegistration, UserProfile |
+| Notify Entrants of lottery results (lottery result, updates, status confirmations) | LotteryManager, UserProfile |
 | Respect Entrant notification preferences (opt out / allowed) | UserProfile |
 | Log notifications for Administrator review | Administrator |
 | Send Organizer-initiated messages to Entrant groups (all, selected, cancelled) | Organizer |
@@ -130,7 +129,7 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Generate QR codes for each Event | Event |
-| Decode scanned QR codes and navigate an Entrant to the Event details | Entrant |
+| Decode scanned QR codes and navigate an Entrant to the Event details | Event |
 
 
 
@@ -149,5 +148,5 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Verify the location, and Entrant is joining an Event from | DeviceIdentity |
+| Verify the location an Entrant is joining an Event from | DeviceIdentity |
 | Be enabled or disabled for an Event | Event |
