@@ -92,10 +92,10 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Select a set of Entrants from an Event WaitingList (event capacity, draw size) | WaitingList |
+| Select a set of Entrants from an Event WaitingList | WaitingList |
 | Creates EventRegistration to store invited Entrant statuses 
 | EventRegistration |
-| Draw replacement Entrant when someone declines or cancels | EventRegistration, WaitingList |
+| Draw replacement Entrant when someone declines or is cancelled | EventRegistration, WaitingList |
 | Ensure the lottery is only run when registration is closed | Event |
 | Provide draw results to Organizer | Organizer |
 
@@ -110,7 +110,7 @@
 | Allow Entrants to accept or decline invitations within the registration period | UserProfile |
 | Add accepted Entrants to the final Event attendee list | Event |
 | Record cancellations so replacements can be drawn | LotteryManager |
-| Provide registration lists to Organizers (invited, accepted, cancelled) | Organizer |
+| Provide registration statuses to Organizers (invited, accepted, declined, cancelled) | Organizer |
 
 
 
@@ -119,10 +119,11 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Notify Entrants of lottery results (lottery result, updates, status confirmations) | LotteryManager, UserProfile |
-| Respect Entrant notification preferences (opt out / allowed) | UserProfile |
+| Send notifications to Entrants (lottery result, updates, status confirmations) | EventRegistration, UserProfile |
+| Send Organizer messages to Entrant groups (all, selected, cancelled) | Organizer, UserProfile |
+| Respect Entrant notification preferences (opt out or allowed) | UserProfile |
 | Log notifications for Administrator review | Administrator |
-| Send Organizer-initiated messages to Entrant groups (all, selected, cancelled) | Organizer |
+
 
 
 
@@ -132,7 +133,7 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Generate QR codes for each Event | Event |
-| Decode scanned QR codes and navigate an Entrant to the Event details | Event |
+| Decode scanned QR codes and navigate an Entrant to the Event view | Event |
 
 
 
@@ -141,8 +142,8 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Upload/Create/Delete poster assets | Organizer |
-| Only allow Admins/organizers to edit the poster Image| Organizer, Administrator, Event |
+| Upload, create, or delete poster images | Organizer |
+| Only allow Administartors or Organizers to edit the poster image| Organizer, Administrator, Event |
 
 
 
@@ -151,5 +152,5 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Verify the location an Entrant is joining an Event from | DeviceIdentity |
+| Verify the location an Entrant is joining an Event from | DeviceIdentity, Event |
 | Be enabled or disabled for an Event | Event |
