@@ -1,0 +1,9 @@
+*GENERAL*
+<img width="231" height="411" alt="image" src="https://github.com/user-attachments/assets/98039b91-dfd6-4300-8d18-47210f99c502" />
+Registration Screen: This UI displays fields for the user to sign up or log in as an entrant, organizer, or admin through different buttons. Logging in is done automatically with device information.
+
+<img width="231" height="411" alt="image" src="https://github.com/user-attachments/assets/9cfc985a-3c92-49a3-9102-51e98163bafc" /> <img width="231" height="412" alt="image" src="https://github.com/user-attachments/assets/1b005533-caee-420b-9de0-dd274c5c5fdf" />
+Log In Screen: This UI shows the user's available account types, allowing selection of the type they want to log in with.
+
+<img width="230" height="410" alt="image" src="https://github.com/user-attachments/assets/b2b481bf-b5da-4f83-8a7c-2a30b3705e99" />
+Settings/Profile Screen: This UI displays fields for editing profile information, as well as a toggle for enabling notifications, and buttons for signing out or deleting the profile.
