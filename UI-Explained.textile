@@ -2,8 +2,35 @@
 <img width="231" height="411" alt="image" src="https://github.com/user-attachments/assets/98039b91-dfd6-4300-8d18-47210f99c502" />
 Registration Screen: This UI displays fields for the user to sign up or log in as an entrant, organizer, or admin through different buttons. Logging in is done automatically with device information.
 
+
 <img width="231" height="411" alt="image" src="https://github.com/user-attachments/assets/9cfc985a-3c92-49a3-9102-51e98163bafc" /> <img width="231" height="412" alt="image" src="https://github.com/user-attachments/assets/1b005533-caee-420b-9de0-dd274c5c5fdf" />
 Log In Screen: This UI shows the user's available account types, allowing selection of the type they want to log in with.
 
+
 <img width="230" height="410" alt="image" src="https://github.com/user-attachments/assets/b2b481bf-b5da-4f83-8a7c-2a30b3705e99" />
 Settings/Profile Screen: This UI displays fields for editing profile information, as well as a toggle for enabling notifications, and buttons for signing out or deleting the profile.
+
+
+*ADMIN-SPECIFIC*
+<img width="229" height="411" alt="image" src="https://github.com/user-attachments/assets/a46064be-3861-43a1-80db-9a1a0ffc449f" />
+Admin Home Screen: This UI displays buttons leading to different screens for viewing events, entrants, organizers, or images, as well as allowing access to the profile.
+
+
+<img width="229" height="412" alt="image" src="https://github.com/user-attachments/assets/af1df4f2-d864-4b3e-be0b-4378efc28b59" />
+Admin Events List Screen: This UI shows a list of all events, with a view of each event organizer, name, draw date, attendee count, and image, as well as red buttons on each event allowing for deletions.
+
+
+<img width="230" height="411" alt="image" src="https://github.com/user-attachments/assets/7744343d-8c02-4417-9e2b-5f73cc7ab4d0" />
+Admin Entrant List Screen: This UI shows a list of all entrants containing their profile picture, full name, and email, as well red buttons on the entrants allowing for deletions.
+
+
+<img width="230" height="412" alt="image" src="https://github.com/user-attachments/assets/1c7ebf10-7997-43de-baee-62049cfa10c6" />
+Admin Organizer List Screen: This UI shows a list of all organizers, including their profile picture, full name, and email, as well as being able to click on a "Notifications" button to navigate to a screen showing all notifications sent by said organizer. Red buttons on each organizer allow for deletions.
+
+
+<img width="229" height="411" alt="image" src="https://github.com/user-attachments/assets/4af50e3a-360b-4550-b55c-9ce6e10b931c" />
+Admin Notifications List Screen: This UI shows a list of all notifications sent out by a specific organizer, named at the top. Each notification is listed with its relevant event, the notification text, the date, as well as a delete button for deletions.
+
+
+<img width="231" height="412" alt="image" src="https://github.com/user-attachments/assets/38db92b6-b014-468a-896c-4d5e160dff12" />
+Admin Images List Screen: This UI displays all event images that have been uploaded by organizers, with a red button in the top right of each event for deletions.
