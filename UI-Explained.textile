@@ -8,7 +8,7 @@ Log In Screen: This UI shows the user's available account types, allowing select
 
 
 <img width="230" height="410" alt="image" src="https://github.com/user-attachments/assets/b2b481bf-b5da-4f83-8a7c-2a30b3705e99" />
-Settings/Profile Screen: This UI displays fields for editing profile information, as well as a toggle for enabling notifications, and buttons for signing out or deleting the profile.
+Settings/Profile Screen: This UI displays fields for editing profile information, as well as a toggle for enabling notifications, and buttons for signing out or deleting the profile. A back button at the top takes the user back to their main screen.
 
 
 *ADMIN-SPECIFIC*
@@ -17,20 +17,49 @@ Admin Home Screen: This UI displays buttons leading to different screens for vie
 
 
 <img width="229" height="412" alt="image" src="https://github.com/user-attachments/assets/af1df4f2-d864-4b3e-be0b-4378efc28b59" />
-Admin Events List Screen: This UI shows a list of all events, with a view of each event organizer, name, draw date, attendee count, and image, as well as red buttons on each event allowing for deletions.
+Admin Events List Screen: This UI shows a list of all events, with a view of each event organizer, name, draw date, attendee count, and image, as well as red buttons on each event allowing for deletions. A back button at the top brings the user back to the home screen.
 
 
 <img width="230" height="411" alt="image" src="https://github.com/user-attachments/assets/7744343d-8c02-4417-9e2b-5f73cc7ab4d0" />
-Admin Entrant List Screen: This UI shows a list of all entrants containing their profile picture, full name, and email, as well red buttons on the entrants allowing for deletions.
+Admin Entrant List Screen: This UI shows a list of all entrants containing their profile picture, full name, and email, as well red buttons on the entrants allowing for deletions. A back button at the top brings the user back to the home screen.
 
 
 <img width="230" height="412" alt="image" src="https://github.com/user-attachments/assets/1c7ebf10-7997-43de-baee-62049cfa10c6" />
-Admin Organizer List Screen: This UI shows a list of all organizers, including their profile picture, full name, and email, as well as being able to click on a "Notifications" button to navigate to a screen showing all notifications sent by said organizer. Red buttons on each organizer allow for deletions.
+Admin Organizer List Screen: This UI shows a list of all organizers, including their profile picture, full name, and email, as well as being able to click on a "Notifications" button to navigate to a screen showing all notifications sent by said organizer. Red buttons on each organizer allow for deletions. A back button at the top brings the user back to the home screen.
 
 
 <img width="229" height="411" alt="image" src="https://github.com/user-attachments/assets/4af50e3a-360b-4550-b55c-9ce6e10b931c" />
-Admin Notifications List Screen: This UI shows a list of all notifications sent out by a specific organizer, named at the top. Each notification is listed with its relevant event, the notification text, the date, as well as a delete button for deletions.
+Admin Notifications List Screen: This UI shows a list of all notifications sent out by a specific organizer, named at the top. Each notification is listed with its relevant event, the notification text, the date, as well as a delete button for deletions. A back button at the top brings the user back to the organizer list screen.
 
 
 <img width="231" height="412" alt="image" src="https://github.com/user-attachments/assets/38db92b6-b014-468a-896c-4d5e160dff12" />
-Admin Images List Screen: This UI displays all event images that have been uploaded by organizers, with a red button in the top right of each event for deletions.
+Admin Images List Screen: This UI displays all event images that have been uploaded by organizers, with a red button in the top right of each event for deletions. A back button at the top brings the user back to the home screen.
+
+
+*ENTRANT-SPECIFIC*
+<img width="230" height="411" alt="image" src="https://github.com/user-attachments/assets/8e3edf4f-e28d-41e0-ba39-b31241593e81" /> <img width="228" height="411" alt="image" src="https://github.com/user-attachments/assets/26576f14-56ba-4c69-9bbc-9b3d50d19938" />
+Entrant Events Screen: This UI displays a list of all events, showing the organizer, image, name, draw date, and attendee number. It also shows buttons at the top to navigate to the app information screen, or to sort and filter events by specific criteria. A bar at the top allows entrants to select between available, waitlisted, enrolled, declined, and historical events. A bottom bar allows the entrant to navigate to a QR code scanning screen, their profile, or a notifications screen.
+
+
+<img width="231" height="412" alt="image" src="https://github.com/user-attachments/assets/ec8b2f64-6b59-4142-b38a-6a447e33f1fa" /><img width="231" height="412" alt="image" src="https://github.com/user-attachments/assets/fb495af6-a10f-45bf-a170-c23535d05b6c" />
+Entrant Sort/Filter Events Fragment: This UI shows fields for the user to sort and filter events on, including searching names, filtering based on enrollment status, adding tags, searching by registration period, or by draw date. Buttons at the bottom allow the user to clear filters or confirm the search.
+
+
+<img width="229" height="411" alt="image" src="https://github.com/user-attachments/assets/a09a4732-0e87-4edd-a8e2-a55ca21b6a85" />
+Entrant Notifications Screen: This UI shows a list of all notifications received by the entrant, with the relevant event and organizer names, as well as a notification text and the profile of the organizer. A back button at the top brings the user back to the events feed.
+
+
+<img width="230" height="409" alt="image" src="https://github.com/user-attachments/assets/4a881a13-1c20-4797-a05a-44d5aa28abb9" />
+Entrant Notification Fragment: This UI shows a fragment resulting from clicking on a notification, displaying the event, organizer, and notification text. A back button in the top left brings the user back to their notification list.
+
+
+<img width="228" height="413" alt="image" src="https://github.com/user-attachments/assets/15d3396b-a2d0-424b-a00a-2e53dd03a296" />
+Entrant App Guide Screen: This UI shows a series of text boxes containing application information, including explanations of the lottery system as well as rules and regulations. A back button at the top brings the user back to their event feed.
+
+
+<img width="231" height="413" alt="image" src="https://github.com/user-attachments/assets/821c581d-f2de-4765-a5fa-88406179f261" /><img width="230" height="411" alt="image" src="https://github.com/user-attachments/assets/e1281bac-b8a8-4060-bb87-dc4c929798be" /><img width="230" height="411" alt="image" src="https://github.com/user-attachments/assets/7dd2aaa5-7d74-4819-8001-34a56b762b4d" />
+Entrant Event Details Screens: This UI shows a detailed view of the event information upon selecting an event from the events feed or scanning a QR code. Displayed on each screen are the event image, name, organizer, draw date and time, attendee count, waitlist count, tags, and description. If the user has not joined the waitlist yet, a join waitlist button is available. If the user is already on the waitlist, a remove waitlist button is available. If the user won the lottery and is on the invite list, buttons to enroll in or decline the event are available. A back button at the top brings the user back to the event feed or the QR code scanner, depending on their source. 
+
+
+<img width="230" height="411" alt="image" src="https://github.com/user-attachments/assets/20a70af3-d565-4cdc-97ab-7e0482155746" />
+Entrant Decline Event Fragment: This UI shows a warning upon the user selecting "Decline Event" after they are selected in the lottery. It displays a warning text with buttons to either go back to the event information screen or proceed with declining.
