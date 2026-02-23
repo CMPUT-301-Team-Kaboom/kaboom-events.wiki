@@ -80,3 +80,31 @@ Organizer Sent Notifications Screen: This UI shows a list of all notifications s
 
 <img width="230" height="413" alt="image" src="https://github.com/user-attachments/assets/8ccd2ddf-e8ef-460a-b13d-f71a8f62ebe7" />
 Organizer Event Details Screen: This UI shows a detailed view of the event information upon selecting an event from the events feed or scanning a QR code. Displayed on each screen are the event image, name, organizer, draw date and time, attendee count, waitlist count, tags, and description. An Edit button at the top opens an event editing screen, and a map button opens a map of all entrants on the waitlist. The organizer can also select between buttons to view which entrants are on their waitlist, invited list, which entrants have declined, and which have enrolled. A back button at the top brings the user back to the event feed or the QR code scanner, depending on their source. 
+
+
+<img width="232" height="410" alt="image" src="https://github.com/user-attachments/assets/0824f63d-915f-4e6a-b884-a7df5621091e" /> <img width="228" height="413" alt="image" src="https://github.com/user-attachments/assets/bd6ba0f1-d803-4f02-9ee1-7f1fbab3d159" />
+Organizer Event Settings Screen: This UI shows a more detailed editing screen for event information. Fields for name, registration period, draw date, entrant count, and an optional waitlist limit are the same as the create event fragment. In addition, this screen also allows addition of tags, an event banner, QR code, location, a toggle to enable geolocation, and a field to add/edit an event description. The save button updates the event with new details, and a back button at the top brings the user back to the event details page.
+
+
+<img width="230" height="410" alt="image" src="https://github.com/user-attachments/assets/c66a67ac-2869-4700-96e7-4f3009fc2b73" />
+Organizer Map Screen: This UI shows a map with red dots for each entrant who has joined the relevant event's waiting list. A back button at the top brings the user back to the event details page.
+
+
+<img width="229" height="410" alt="image" src="https://github.com/user-attachments/assets/df95a1cb-7821-4a07-9d92-77dbb632439e" /> <img width="230" height="411" alt="image" src="https://github.com/user-attachments/assets/cc913111-cc37-4970-9c1f-684ebff915b9" />
+Organizer Waitlist Screen: This UI shows a list of all entrants on the waitlist for a specific event, with the number of entrants displayed in the top left. Each entrant is displayed with their full name, email, and profile picture. The select button at the top right allows the user to checkbox certain waitlisted entrants to send a notification. A back button at the top brings the organizer back to the event details page.
+
+
+<img width="231" height="412" alt="image" src="https://github.com/user-attachments/assets/20210dfc-99f7-4f9b-aa21-be74c4e8ca45" /> <img width="231" height="412" alt="image" src="https://github.com/user-attachments/assets/2b3b8d4b-4f8d-496d-9258-b3982acc75bf" />
+Organizer Invited Screen: This UI shows a list of all entrants who were selected in the lottery for a specific event, with the number of invited entrants displayed in the top left. Each entrant is displayed with their full name, email, and profile picture. The select button at the top right allows the user to checkbox certain waitlisted entrants to send a notification or uninvite. A back button at the top brings the organizer back to the event details page.
+
+
+<img width="230" height="411" alt="image" src="https://github.com/user-attachments/assets/dcc5af7d-d4b3-4cbe-82cf-74836e952948" /> <img width="232" height="412" alt="image" src="https://github.com/user-attachments/assets/7c18853d-789f-41d7-946f-68e485641c53" />
+Organizer Declined Screen: This UI shows a list of all entrants who declined/cancelled for a specific event, with the number of declined entrants displayed in the top left. Each entrant is displayed with their full name, email, and profile picture. The select button at the top right allows the user to checkbox certain waitlisted entrants to send a notification. A back button at the top brings the organizer back to the event details page.
+
+
+<img width="229" height="412" alt="image" src="https://github.com/user-attachments/assets/6624a9f7-49d2-484e-ab96-3d7eb01b83e4" /> <img width="230" height="412" alt="image" src="https://github.com/user-attachments/assets/71cde848-60c1-4457-a8bc-999d3e00c2e4" />
+Organizer Enrolled Screen: This UI shows a list of all entrants who enrolled in a specific event, with the number of enrolled entrants displayed in the top left. Each entrant is displayed with their full name, email, and profile picture. The select button at the top right allows the user to checkbox certain waitlisted entrants to send a notification, or navigate to exporting a list of all enrolled users. A back button at the top brings the organizer back to the event details page.
+
+
+<img width="229" height="410" alt="image" src="https://github.com/user-attachments/assets/ca12dabc-2df4-45bc-ba50-303f7d77c787" />
+Organizer Create Notification Fragment: This UI shows a field for the organizer to add notification text to be sent out to selected entrants, with a back button to navigate back to the relevant list and a send button to send out the notification.
