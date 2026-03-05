@@ -1,0 +1,1 @@
+Keeps track of meetings held in the lab section
