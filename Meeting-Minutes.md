@@ -1,5 +1,5 @@
 # Week 2 Meeting March 3
-Attendance: Alyssa, Anna, Ash, Ben, Liz Kevin
+Attendance: Alyssa, Anna, Ash, Ben, Liz, Kevin
 
 ## Discussion:
 Team talked about progress over the previous week and laid out steps to be completed for next.
