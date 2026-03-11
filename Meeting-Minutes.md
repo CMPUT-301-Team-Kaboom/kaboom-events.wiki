@@ -75,3 +75,80 @@ Blockers:
 
 Working on Next:
 - Admin image browsing and deletion
+
+
+# Week 2 Meeting March 10
+Attendance: Alyssa, Anna, Ash, Ben, Liz, Kevin
+
+## Discussion:
+Asked TA for clarification on admin profiles, notifications and image handling.
+Discussed team assignments heading into project part 3 deadline.
+
+## Updates:
+###Ben
+Completed: 
+- Event class logic updates
+- GlobalUser logic
+- Button actions for EventDetailsActivity
+- Event Creation db integration
+- PR reviews
+Blockers: n/a
+Working on Next:
+- Lottery code
+- Javadocs
+- PR reviews and support leading into PP3
+
+### Ashley
+Completed:
+- Organizer viewing entrants in the waitlist
+- Admin image browsing and deleting
+- Integrating image uploading with admin image browsing
+- PR reviews :D
+Blockers:
+- Firebase payment upgrade
+Working on Next:
+- Hooking up image uploading to the database
+- Javadocs and Unit tests
+
+
+### Kevin
+Completed:
+- Admin home page
+- Finished criteria page
+Working on next:
+- Notifications list for organizers
+- Javadocs :(
+
+
+
+### Elizabeth
+Completed: 
+- Organizer event list display connected to db
+- Admin event list display connected to db
+Blockers:
+- Couldn’t get a button to work
+Working on Next:
+- Admin event list delete events
+- Javadocs to my classes
+
+### Anna 
+Completed: 
+- Entrant join waiting list 
+- Entrant leave waiting list 
+- Entrant delete profile 
+Blockers: 
+Working on next: 
+
+
+
+### Alyssa:
+Completed:
+- Profile & organizer list UI
+- Admin view/browse organizers & profiles
+- Admin delete organizers & profiles
+Blockers:
+Working on next:
+- Connect edit event with database
+- Testing
+- Javadocs for my own stuff
+- Update UI screens for UI Explained and UI Flowchart
