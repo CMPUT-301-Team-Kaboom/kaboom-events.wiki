@@ -1,3 +1,47 @@
+# Start Flow
+TODO
+
+# Entrant Flow
+
+### EventsListActivity
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Display info and filter buttons | CriteriaAppGuideActivity |
+| Display scan QR, profile, and notification buttons | N/A |
+| Display create event button if user is organizer or filter tabs if user is entrant | User, CreateEventDialogFragment |
+| Display events in database according to user role | User, EventsListFragment |
+
+### EventsListFragment
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Fetch events from database according to user role (all events for an entrant, personally made events for an organizer) | User, Event |
+| Display fetched events | Event, EventArrayAdapter, EventsListActivity |
+| Allow events to be clickable to get more details | Event, EventDetailsActivity |
+
+### EventArrayAdapter
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Display events as list items with organizer, name, draw date, attendees | Event, EventsListFragment |
+
+### EventDetailsActivity
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Display details (name, organizer, draw date, registration period, attendees count, tags, description) | Event |
+| Display control options based on user role and status (entrant can join or leave waitlist, etc.) | User |
+
+### Event
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Store event details (id, name, organizer, draw date, registration period, attendees, waitlist, tags, description, poster) | EventDetailsActivity, EventArrayAdapter, EventsListFragment |
+
+# Organizer Flow
+TODO
+
 # Admin Flow
 
 ### AdminHomeActivity
@@ -19,24 +63,60 @@
 |------------------|---------------|
 | Display the events stored in the database | EventsListFragment |
 
-### AdminsProfilesListActivity
+### AdminProfilesListActivity
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Display the entrants stored in the database | ProfileArrayAdapter |
-| Allow deletion of the entrants stored in the database | ProfileArrayAdapter |
+| Fetches the entrants stored in the database | ProfileArrayAdapter |
+| Displays the entrants stored in the database | ProfileArrayAdapter |
 
-### AdminsOrganizersListActivity
+### ProfileArrayAdapter
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Display the organizers stored in the database | OrganizerArrayAdapter |
-| Allow deletion of the organizers stored in the database | OrganizerArrayAdapter |
+| Display entrant profiles as list items with name and email | User, AdminProfilesListActivity |
+| Allow deletion of the entrants stored in the database | User |
 
-### AdminsImagesActivity
+### AdminOrganizersListActivity
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Fetches the organizers stored in the database | OrganizerArrayAdapter |
+| Displays the organizers stored in the database | OrganizerArrayAdapter |
+
+### OrganizerArrayAdapter
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Display organizer profiles as list items with name and email | User, AdminOrganizersListActivity |
+| Allow deletion of the organizers stored in the database | User |
+
+### AdminImagesActivity
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Display the images stored in the database | ImageArrayAdapter |
-| Allow deletion of the images stored in the database | ImageArrayAdapter |
+| Allow deletion of the images stored in the database | PosterImageHandler |
+
+### AdminImagesArrayAdapter
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Display poster images in a grid | Image, AdminImagesActivity |
+
+### PosterImageHandler
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Fetch all poster images in the database | Image, AdminImagesActivity |
+| Delete functionality of poster images from the database | Image, AdminImagesArrayAdapter, AdminImagesActivity |
+| Upload functionality of poster images to the database | Image |
+
+### Image
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Store a path to an image url | PosterImageHandler, AdminImagesActivity, AdminImagesArrayAdapter |
+
+
 
