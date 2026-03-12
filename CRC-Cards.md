@@ -10,7 +10,7 @@ TODO
 | Display info and filter buttons | CriteriaAppGuideActivity |
 | Display scan QR, profile, and notification buttons | N/A |
 | Display create event button if user is organizer or filter tabs if user is entrant | User, CreateEventDialogFragment |
-| Display events in database according to user role | User, EventsListFragment |
+| Display events from the database according to user role | User, EventsListFragment |
 
 ### EventsListFragment
 
@@ -30,8 +30,8 @@ TODO
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Display details (name, organizer, draw date, registration period, attendees count, tags, description) | Event |
-| Display control options based on user role and status (entrant can join or leave waitlist, etc.) | User |
+| Display details (organizer, name, draw date, registration period, attendees count, tags, description) | Event |
+| Display control options based on user role and status (entrant can join or leave waitlist, organizer can view waitlist or edit their event) | User,  OrganizerWaitlistActivity, EditEventActivity, |
 
 ### Event
 
@@ -40,7 +40,33 @@ TODO
 | Store event details (id, name, organizer, draw date, registration period, attendees, waitlist, tags, description, poster) | EventDetailsActivity, EventArrayAdapter, EventsListFragment |
 
 # Organizer Flow
-TODO
+
+### CreateEventDialogFragment
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Take as input event details (name, registration period, draw date, attendee limit)  | Event |
+| Create an event from the details and store it in the database | Event |
+
+### EditEventActivity
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Take in as input details of an event (name, organizer, draw date, registration period, attendees, waitlist, tags, description, poster)  | N/A |
+
+### OrganizerWaitlistActivity
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Fetch an organizer's event's waitlist info  | OrganizerWaitlistAdapter |
+| Display an organizer's event's waitlist info  | OrganizerWaitlistAdapter, EventDetailsActivity |
+
+### OrganizerWaitlistAdapter
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Fetches an organizer's event's entrants on waitlist  | OrganizerWaitlistActivity |
+| Display an organizer's event's entrants on waitlist  | OrganizerWaitlistActivity |
 
 # Admin Flow
 
