@@ -11,9 +11,7 @@ Completed:
 - UI Templates for project wide reusability
 - Java code for Event details, Shallow event creation and connecting event list with event Details
 - PR Reviews  
-
 Blockers: n/a  
-
 Working on next:
 - finishing event details functionality
 
@@ -21,10 +19,8 @@ Working on next:
 Completed:
 - Sign in via device id
 - Entrant lottery criteria
-
 Blockers:
 - None
-
 Working on Next:
 - Code event listeners for lottery criteria page
 - Do admin user stories
@@ -36,32 +32,26 @@ Completed:
  Blockers:
 - The Event class should store the name of the event organizer for easier display
 - Don’t know how to show posters yet
-
 Working on Next:
-- Allow Entrants to view waitlist size
-- Setup entrant’s event history
+- Setup event lists for all roles
 
 ### Anna
 Completed: 
 - Entrant add profile 
 - Entrant update profile 
-
 Blockers:
 - None 
-
 Working on Next:
 - Entrant delete profile 
-- Entrant join/leave waitnign list 
+- Entrant join/leave waiting list 
 
 ### Alyssa
 Completed:
 - Deep event creation UI 
 - Event editing code
-
 Blockers:
 - QR Code - need to figure out logic of bringing the user to an event view specific to either entrant or organizer or admin 
 - Geolocation, database connecting
-
 Working on next:
 - Admin views & functions (organizers, profiles) (viewing & deletion)
 - QR Code stuff
@@ -69,15 +59,13 @@ Working on next:
 ### Ashley
 Completed: 
 - Poster image uploading logic in PosterImageHandler
-
 Blockers:
 - Waiting on event UI for connecting the button functionality
-
 Working on Next:
 - Admin image browsing and deletion
 
 
-# Week 2 Meeting March 10
+# Week 3 Meeting March 10
 Attendance: Alyssa, Anna, Ash, Ben, Liz, Kevin
 
 ## Discussion:
@@ -85,7 +73,7 @@ Asked TA for clarification on admin profiles, notifications and image handling.
 Discussed team assignments heading into project part 3 deadline.
 
 ## Updates:
-###Ben
+### Ben
 Completed: 
 - Event class logic updates
 - GlobalUser logic
@@ -110,7 +98,6 @@ Working on Next:
 - Hooking up image uploading to the database
 - Javadocs and Unit tests
 
-
 ### Kevin
 Completed:
 - Admin home page
@@ -119,16 +106,15 @@ Working on next:
 - Notifications list for organizers
 - Javadocs :(
 
-
-
 ### Elizabeth
 Completed: 
 - Organizer event list display connected to db
 - Admin event list display connected to db
+- A few pr reviews
 Blockers:
 - Couldn’t get a button to work
 Working on Next:
-- Admin event list delete events
+- Filter events list
 - Javadocs to my classes
 
 ### Anna 
@@ -138,8 +124,6 @@ Completed:
 - Entrant delete profile 
 Blockers: 
 Working on next: 
-
-
 
 ### Alyssa:
 Completed:
