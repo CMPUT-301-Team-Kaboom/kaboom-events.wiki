@@ -82,7 +82,7 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Take as input event details (name, registration period, draw date, attendee limit)  | Event |
-| Create an event from the details and store it in the database | Event |
+| Create an event from the details and store it in the database | Event, FirestoreUtils|
 
 ### EditEventActivity
 
