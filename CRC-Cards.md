@@ -4,19 +4,32 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Take in as input user sign up information (name, email, phone, role) | User|
+| Take in as input user sign up information (name, email, phone, role) | User |
 | Store device ID | User |
 | Add a user to the database | User |
 | Direct user to their appropriate home page upon successful sign up | User, AdminHomeActivity, EventsList Activity |
 
-### RegistrationActivity
+### LogInActivity
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Take in as input user sign up information (name, email, phone, role) | User|
-| Store device ID | User |
-| Add a user to the database | User |
-| Direct user to their appropriate home page upon successful sign up | User, AdminHomeActivity, EventsList Activity |
+| Recognize a user by their device ID | User |
+| Direct user to their appropriate home page upon successful login | User, AdminHomeActivity, EventsList Activity |
+
+### User
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Store user info (id, name, email, phone, role) | User |
+| Allow access to user info | EventsListActivity, AdminHomeActivity, EventDetailsActivity |
+
+### MyApp
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Store user as a global variable so it can be accessed throughout the app | User, EventsListActivity, AdminHomeActivity, EventDetailsActivity |
+
+
 # Entrant Flow
 
 ### EventsListActivity
@@ -55,6 +68,13 @@
 |------------------|---------------|
 | Store event details (id, name, organizer, draw date, registration period, attendees, waitlist, tags, description, poster) | EventDetailsActivity, EventArrayAdapter, EventsListFragment |
 
+### CriteriaAppGuideActivity
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Display lottery selection rules | EventsListActivity |
+
+
 # Organizer Flow
 
 ### CreateEventDialogFragment
@@ -83,6 +103,7 @@
 |------------------|---------------|
 | Fetches an organizer's event's entrants on waitlist  | OrganizerWaitlistActivity |
 | Display an organizer's event's entrants on waitlist  | OrganizerWaitlistActivity |
+
 
 # Admin Flow
 
@@ -159,6 +180,3 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Store a path to an image url | PosterImageHandler, AdminImagesActivity, AdminImagesArrayAdapter |
-
-
-
