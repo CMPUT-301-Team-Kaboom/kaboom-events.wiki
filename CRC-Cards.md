@@ -1,6 +1,22 @@
 # Start Flow
-TODO
 
+### RegistrationActivity
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Take in as input user sign up information (name, email, phone, role) | User|
+| Store device ID | User |
+| Add a user to the database | User |
+| Direct user to their appropriate home page upon successful sign up | User, AdminHomeActivity, EventsList Activity |
+
+### RegistrationActivity
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Take in as input user sign up information (name, email, phone, role) | User|
+| Store device ID | User |
+| Add a user to the database | User |
+| Direct user to their appropriate home page upon successful sign up | User, AdminHomeActivity, EventsList Activity |
 # Entrant Flow
 
 ### EventsListActivity
