@@ -174,5 +174,6 @@ Completed:
 - Event Filtering by Tags and Enrollment status (#4)
 - DB integration for Entrant joining/leaving waitlist (#1, #2)
 - Updated UI elements and information for event guidelines (#16)
-- Closed Issues: #4 (co-closed with Elizabeth)
+- Closed Issues:
+ #4: US 01.01.04: Entrant filter events list (co-closed with Elizabeth)
 
