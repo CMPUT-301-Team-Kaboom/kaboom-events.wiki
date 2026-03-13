@@ -3,16 +3,16 @@
 Registration Screen: This UI displays fields for the user to sign up or log in as an entrant, organizer, or admin through different buttons. The user can sign up with their name, email, role, and optionally their phone number. Logging in is done automatically with device information.
 
 
-<img width="455" height="1007" alt="Screenshot 2026-03-13 151247" src="https://github.com/user-attachments/assets/b3f6eb43-0bc6-48cc-a5de-95367bf969bc" />
+<img width="455" height="1007" alt="Screenshot 2026-03-13 151247" src="https://github.com/user-attachments/assets/b3f6eb43-0bc6-48cc-a5de-95367bf969bc"/>
 Log In Screen: This UI shows the user's available account types, allowing selection of the type they want to log in with.
 
 
-<img width="451" height="1009" alt="Screenshot 2026-03-13 151346" src="https://github.com/user-attachments/assets/1c4d0642-a87d-473a-8a94-306e5ee6a93b" />
+<img width="451" height="1009" alt="Screenshot 2026-03-13 151346" src="https://github.com/user-attachments/assets/1c4d0642-a87d-473a-8a94-306e5ee6a93b"/>
 Settings/Profile Screen: This UI displays fields for editing profile information, as well as a toggle for enabling notifications, and buttons for signing out or deleting the profile. A back button at the top takes the user back to their main screen.
 
 
 *ADMIN-SPECIFIC*
-<img width="450" height="1008" alt="Screenshot 2026-03-13 151328" src="https://github.com/user-attachments/assets/72d80e1f-d218-4a11-966f-47f80a817144" />
+<img width="450" height="1008" alt="Screenshot 2026-03-13 151328" src="https://github.com/user-attachments/assets/72d80e1f-d218-4a11-966f-47f80a817144"/>
 Admin Home Screen: This UI displays buttons leading to different screens for viewing events, entrants, organizers, or images, as well as allowing access to the profile.
 
 
