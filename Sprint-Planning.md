@@ -148,3 +148,21 @@ Working on next:
 - Testing
 - Javadocs for my own stuff
 - Update UI screens for UI Explained and UI Flowchart
+
+# Week 4 Meeting March 17
+
+## Discussion
+TBD
+
+## Updates
+
+### Ben
+Completed:
+- PR Reviews
+- UML Diagram
+- Documentation
+- Event Filtering by Tags and Enrollment status (#4)
+- DB integration for Entrant joining/leaving waitlist (#1, #2)
+- Updated UI elements and information for event guidelines (#16)
+- Closed Issues: #4 (co-closed with Elizabeth)
+
