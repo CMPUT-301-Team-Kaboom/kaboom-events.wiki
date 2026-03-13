@@ -62,6 +62,14 @@
 | Display details (organizer, name, draw date, registration period, attendees count, tags, description) | Event |
 | Display control options based on user role and status (entrant can join or leave waitlist, organizer can view waitlist or edit their event) | User,  OrganizerWaitlistActivity, EditEventActivity, |
 
+### EntrantSettingsActivity
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Display the user's details (name, email, phone) | FirebaseDB |
+| Allow user to log out | User |
+| Allow user to delete their account | MyApp |
+
 ### Event
 
 | Responsibilities | Collaborators |
