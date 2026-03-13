@@ -35,6 +35,12 @@
 |------------------|---------------|
 | Perform event-related database operations | Event, User, EntrantListType, EventsListFragment |
 
+### FirestoreUtils
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Perform fetch-related database operations | CreateEventDialogFragment |
+
 ### FirebaseDB
 
 | Responsibilities | Collaborators |
