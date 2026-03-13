@@ -1,4 +1,5 @@
 *GENERAL*
+
 <img width="441" height="991" alt="Screenshot 2026-03-13 151224" src="https://github.com/user-attachments/assets/38829458-6a4e-4f8c-96db-d6e47b5239fb" />
 Registration Screen: This UI displays fields for the user to sign up or log in as an entrant, organizer, or admin through different buttons. The user can sign up with their name, email, role, and optionally their phone number. Logging in is done automatically with device information.
 
