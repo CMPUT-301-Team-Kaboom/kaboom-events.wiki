@@ -46,7 +46,6 @@
 |------------------|---------------|
 | Perform user-related database operations | Role |
 
-
 ### QRCodeManager
 
 | Responsibilities | Collaborators |
@@ -54,7 +53,6 @@
 | Generate QR codes for each Event | Event, CreateEventDialogFragment | 
 | Return QR Image for display or saving | PosterImageHandler, CreateEventDialogFragment |
 | Decode scanned QR codes and navigate to the Event details| User |
-
 
 ### GeolocationManager
 
@@ -64,7 +62,6 @@
 | Store entrant join location in database | EventUtils, Event, User |
 | Check whether geolocation is enabled for an event | Event |
 | Retrieve device location when entrant joins waitlist | EventDetailsActivity, User | 
-
 
 ### EventGeolocation
 
@@ -288,7 +285,7 @@
 |------------------|---------------|
 | Store a path to an image url | PosterImageHandler, AdminImagesActivity, AdminImagesArrayAdapter |
 
-###AdminNoftificationLogsActivity
+### AdminNoftificationLogsActivity
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
