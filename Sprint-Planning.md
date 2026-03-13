@@ -1,7 +1,8 @@
 # Week 1 Meeting Feb 24
 Attendance: Anna, Ash, Ben, Liz, Kevin
 
-## Discussion Team discussed outcome of Project Part 2 and began planning upcoming work for Project Part 3. User stories were divided for each team member with goals set for the next week and further for Project Part 3.
+## Discussion
+Team discussed outcome of Project Part 2 and began planning upcoming work for Project Part 3. User stories were divided for each team member with goals set for the next week and further for Project Part 3.
 
 
 # Week 2 Meeting March 3
