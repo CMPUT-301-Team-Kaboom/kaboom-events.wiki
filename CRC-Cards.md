@@ -33,7 +33,7 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Perform event-related database operations | Event, User, EntrantListType |
+| Perform event-related database operations | Event, User, EntrantListType, EventsListFragment |
 
 ### FirebaseDB
 
@@ -48,8 +48,9 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Display info and filter buttons | CriteriaAppGuideActivity |
-| Display scan QR, profile, and notification buttons | N/A |
+| Display info buttons | CriteriaAppGuideActivity |
+| Accept filters to pass along | FilterEventsDialogFragment, FilterEventsDialogFragment |
+| Display scan QR, profile, and notification buttons | EntrantSettingsActivity |
 | Display create event button if user is organizer or filter tabs if user is entrant | User, CreateEventDialogFragment |
 | Display events from the database according to user role | User, EventsListFragment |
 
@@ -58,6 +59,7 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Fetch events from database according to user role (all events for an entrant, personally made events for an organizer) | User, Event |
+| Filter events when user applies filters | Event, EventArrayAdapter, EventsListActivity, FilterEventsDialogFragment |
 | Display fetched events | Event, EventArrayAdapter, EventsListActivity |
 | Allow events to be clickable to get more details | Event, EventDetailsActivity |
 
@@ -73,6 +75,14 @@
 |------------------|---------------|
 | Display details (organizer, name, draw date, registration period, attendees count, tags, description) | Event |
 | Display control options based on user role and status (entrant can join or leave waitlist, organizer can view waitlist or edit their event) | User,  OrganizerWaitlistActivity, EditEventActivity, |
+
+### FilterEventsDialogFragment
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Take as input filters (name, status, tags, registration dates, draw date) from user for events | User, Event |
+| Allow the removal of previously set filters | EventsListActivity |
+| Pass filters along | EventsListActivity |
 
 ### EntrantSettingsActivity
 
