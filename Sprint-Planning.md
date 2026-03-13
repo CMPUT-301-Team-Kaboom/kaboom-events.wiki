@@ -1,3 +1,5 @@
+Each week covers what team members worked on and completed in the previous week.
+
 # Week 1 Meeting Feb 24
 Attendance: Anna, Ash, Ben, Liz, Kevin
 
@@ -22,27 +24,33 @@ Completed:
 - #48: Shallow Event Creation
 - #21: US 02.01.04: Organizer set registration period
 - #25: US 02.03.01: Organizer limit num of entrants
+
 Blockers: n/a  
+
 Working on next:
 - finishing event details functionality (related to #15, #21, #25)
 
 ### Kevin
 Completed:
-- Sign in via device id
-- Entrant lottery criteria
+- US 01.07.01: Entrant device identification
+- US 01.05.05: Entrant view criteria/guidelines for lottery selection process
+
 Blockers:
 - None
+
 Working on Next:
 - Code event listeners for lottery criteria page
-- Do admin user stories
+- Admin related user stores
 
 ### Elizabeth
 Completed: 
 - Fetched events from db
-- Displayed events form db
+- US 01.01.03: Entrant event list
+
  Blockers:
 - The Event class should store the name of the event organizer for easier display
 - Don’t know how to show posters yet
+
 Working on Next:
 - Setup event lists for all roles
 
@@ -50,11 +58,14 @@ Working on Next:
 Completed: 
 - US: 01.02.01 Entrant add personal Info 
 - US: 01.02.02 Entrant update person Info 
+
 Blockers:
 - None 
+
 Working on Next:
-- Entrant delete profile 
-- Entrant join/leave waiting list 
+- US 01.02.04: Entrant delete profile
+- US 01.01.02: Entrant Leave waiting list for specific event
+- US 01.01.01: Entrant Join waiting list for specific event
 
 ### Alyssa
 Completed:
@@ -75,8 +86,10 @@ Working on next:
 Completed: 
 - US 02.04.01: Organizer upload event poster to details
 - US 02.04.02: Organizer event poster update
+
 Blockers:
 - Waiting on event UI for connecting the button functionality
+
 Working on Next:
 - US 03.06.01: Admin browse images
 - US 03.03.01: Admin remove images
@@ -97,8 +110,9 @@ Completed:
 - Button actions for EventDetailsActivity
 - Event Creation db integration
 - PR reviews
-- 
+
 Blockers: n/a
+
 Working on Next:
 - Lottery code
 - Javadocs
@@ -108,11 +122,13 @@ Working on Next:
 Completed:
 - US 02.02.01: Organizer view list of entrants in wait list
 - US 03.06.01: Admin browse images
--US 03.03.01: Admin remove images
+- US 03.03.01: Admin remove images
 - Integrating image uploading with admin image browsing
 - PR reviews :D
+
 Blockers:
 - Firebase payment upgrade
+
 Working on Next:
 - Hooking up image uploading to the database
 - Javadocs and Unit tests
@@ -121,19 +137,22 @@ Working on Next:
 Completed:
 - Admin home page
 - Finished criteria page
+
 Working on next:
-- Notifications list for organizers
+- US 03.08.01: Admin review logs of notifications sent by orgs
 - Javadocs :(
 
 ### Elizabeth
 Completed: 
 - Organizer event list display connected to db
-- Admin event list display connected to db
+- US 03.04.01: Admin browse events
 - A few pr reviews
+
 Blockers:
 - Couldn’t get a button to work
+
 Working on Next:
-- Filter events list
+- US 01.01.04: Entrant filter events list
 - Javadocs to my classes
 
 ### Anna 
@@ -141,9 +160,10 @@ Completed:
 - US: 01.01.01 Entrant join waiting list 
 - US: 01.01.02 Entrant leave waiting list 
 - US: 01.02.04 Entrant delete profile 
+
 Working on next: 
 - Javadocs to classes
--Update CRC
+- Update CRC
 
 ### Alyssa:
 Completed:
@@ -177,3 +197,9 @@ Completed:
 - Closed Issues:
  #4: US 01.01.04: Entrant filter events list (co-closed with Elizabeth)
 
+
+### Ashley
+Completed:
+- US 02.06.01: Organizer view invited entrants
+- US 02.06.03: Organizer see final enrolled entrants
+- US 02.06.02: Organizer list of cancelled entrants
