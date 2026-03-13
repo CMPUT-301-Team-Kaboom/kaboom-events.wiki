@@ -55,14 +55,16 @@ Working on Next:
 
 ### Alyssa
 Completed:
-- Deep event creation UI 
-- Event editing code
+- US 02.01.04 As an organizer, I want to set a registration period.
 Blockers:
 - QR Code - need to figure out logic of bringing the user to an event view specific to either entrant or organizer or admin 
 - Geolocation, database connecting
 Working on next:
-- Admin views & functions (organizers, profiles) (viewing & deletion)
-- QR Code stuff
+- US 02.01.01 As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app.
+- US 03.01.01 As an administrator, I want to be able to remove events.
+- US 03.02.01 As an administrator, I want to be able to remove profiles.
+- US 03.05.01 As an administrator, I want to be able to browse profiles.
+- US 03.07.01 As an administrator I want to remove organizers that violate app policy.
 
 ### Ashley
 Completed: 
@@ -140,12 +142,12 @@ Working on next:
 
 ### Alyssa:
 Completed:
-- Profile & organizer list UI
-- Admin view/browse organizers & profiles
-- Admin delete organizers & profiles
+- US 03.01.01 As an administrator, I want to be able to remove events.
+- US 03.02.01 As an administrator, I want to be able to remove profiles.
+- US 03.05.01 As an administrator, I want to be able to browse profiles.
+- US 03.07.01 As an administrator I want to remove organizers that violate app policy.
 Blockers:
 Working on next:
-- Connect edit event with database
 - Testing
 - Javadocs for my own stuff
 - Update UI screens for UI Explained and UI Flowchart
