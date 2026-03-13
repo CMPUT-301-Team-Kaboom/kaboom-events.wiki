@@ -44,8 +44,8 @@ Working on Next:
 
 ### Anna
 Completed: 
-- Entrant add profile 
-- Entrant update profile 
+- US: 01.02.01 Entrant add personal Info 
+- US: 01.02.02 Entrant update person Info 
 Blockers:
 - None 
 Working on Next:
@@ -130,11 +130,12 @@ Working on Next:
 
 ### Anna 
 Completed: 
-- Entrant join waiting list 
-- Entrant leave waiting list 
-- Entrant delete profile 
-Blockers: 
+- US: 01.01.01 Entrant join waiting list 
+- US: 01.01.02 Entrant leave waiting list 
+- US: 01.02.04 Entrant delete profile 
 Working on next: 
+- Javadocs to classes
+-Update CRC
 
 ### Alyssa:
 Completed:
