@@ -18,7 +18,10 @@ Completed:
 - UI Templates for project wide reusability
 - Java code for Event details, Shallow event creation and connecting event list with event Details (related to Issues #21, #25)
 - PR Reviews
-- Issues closed: #48, #21, #25
+- Issues closed: 
+- #48: Shallow Event Creation
+- #21: US 02.01.04: Organizer set registration period
+- #25: US 02.03.01: Organizer limit num of entrants
 Blockers: n/a  
 Working on next:
 - finishing event details functionality (related to #15, #21, #25)
