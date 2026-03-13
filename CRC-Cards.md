@@ -119,27 +119,49 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Take as input event details (name, registration period, draw date, attendee limit)  | Event |
-| Create an event from the details and store it in the database | Event, FirestoreUtils|
+| Create an event from the details and store it in the database | Event, EventUtils |
 
 ### EditEventActivity
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Take in as input details of an event (name, organizer, draw date, registration period, attendees, waitlist, tags, description, poster) to update the database with | Event, EventUtils |
+| Take in as input details of an event (name, organizer, draw date, registration period, attendees, waitlist, tags, description, poster) | Event, PosterImageHandler |
+| Update event in database | EventUtils |
 
 ### OrganizerWaitlistActivity
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Fetch an organizer's event's waitlist info  | OrganizerWaitlistAdapter |
-| Display an organizer's event's waitlist info  | OrganizerWaitlistAdapter, EventDetailsActivity |
+| Fetch an organizer's event's waitlist info  | OrganizerEntrantListAdapter |
+| Display an organizer's event's waitlist info  | OrganizerEntrantListAdapter, EventDetailsActivity |
 
-### OrganizerWaitlistAdapter
+### OrganizerInvitedActivity
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Fetches an organizer's event's entrants on waitlist  | OrganizerWaitlistActivity |
-| Display an organizer's event's entrants on waitlist  | OrganizerWaitlistActivity |
+| Fetch an organizer's event's invited list info  | OrganizerEntrantListAdapter |
+| Display an organizer's event's invited list info  | OrganizerEntrantListAdapter, EventDetailsActivity |
+
+### OrganizerEnrolledActivity
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Fetch an organizer's event's enrolled list info  | OrganizerEntrantListAdapter |
+| Display an organizer's event's enrolled list info  | OrganizerEntrantListAdapter, EventDetailsActivity |
+
+### OrganizerDeclinedActivity
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Fetch an organizer's event's declined list list info  | OrganizerEntrantListAdapter |
+| Display an organizer's event's declined list info  | OrganizerEntrantListAdapter, EventDetailsActivity |
+
+### OrganizerEntrantListAdapter
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Fetches an organizer's event's entrants on a list  |  |
+| Display an organizer's event's entrants on a list  | OrganizerWaitlistActivity, OrganizerInvitedActivity, OrganizerEnrolledActivity, OrganizerDeclinedActivity |
 
 
 # Admin Flow
@@ -148,20 +170,23 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Display button to view admin user's profile | AdminActivity |
+| Display button to view admin user's profile | EntrantSettingsActivity |
 | Display buttons to view events, entrants, organizers, images | AdminEventsActivity, AdminProfilesListActivity, AdminOrganizersListActivity, AdminImagesActivity |
-
-### AdminActivity
-
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Display the admin user's profile | User |
 
 ### AdminEventsActivity
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Display the events stored in the database | EventsListFragment |
+| Fetches the events stored in the database | EventUtils, AdminEventArrayAdapter |
+| Displays the events stored in the database | AdminEventArrrayAdapter |
+| Allow clicking the events to see more details | Event, EventDetailsActivity |
+
+### AdminEventArrayAdapter
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Display events as list items | Event, AdminEventsActivity |
+| Allow deletion of the events stored in the database | Event |
 
 ### AdminProfilesListActivity
 
