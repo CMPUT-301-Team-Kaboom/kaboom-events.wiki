@@ -9,8 +9,7 @@
 | Add a user to the database | User |
 | Direct user to their appropriate home page upon successful sign up | User, AdminHomeActivity, EventsList Activity |
 
-### LogInActivity
-
+### LogInActivity 
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Recognize a user by their device ID | User |
@@ -110,6 +109,13 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Display lottery selection rules | EventsListActivity |
+
+### QRCodeManager
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Generate QR codes for each Event | Event| 
+| Decode scanned QR codes and navigate to the Event details| User |
 
 
 # Organizer Flow
