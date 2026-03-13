@@ -1,1 +1,1 @@
-![Updated UI Flowchart](https://github.com/user-attachments/assets/52d3533e-bfd6-4e16-9e94-61ca2817b8d5)
+![Updated UI Flowchart (1)](https://github.com/user-attachments/assets/98b1c93c-9949-4dfd-948d-7dfb33c6b89a)
