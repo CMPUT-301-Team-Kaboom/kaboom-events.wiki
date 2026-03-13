@@ -65,11 +65,13 @@ Working on next:
 
 ### Ashley
 Completed: 
-- Poster image uploading logic in PosterImageHandler
+- US 02.04.01: Organizer upload event poster to details
+- US 02.04.02: Organizer event poster update
 Blockers:
 - Waiting on event UI for connecting the button functionality
 Working on Next:
-- Admin image browsing and deletion
+- US 03.06.01: Admin browse images
+- US 03.03.01: Admin remove images
 
 
 # Week 3 Meeting March 10
@@ -96,8 +98,9 @@ Working on Next:
 
 ### Ashley
 Completed:
-- Organizer viewing entrants in the waitlist
-- Admin image browsing and deleting
+- US 02.02.01: Organizer view list of entrants in wait list
+- US 03.06.01: Admin browse images
+-US 03.03.01: Admin remove images
 - Integrating image uploading with admin image browsing
 - PR reviews :D
 Blockers:
