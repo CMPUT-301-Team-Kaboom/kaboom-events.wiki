@@ -69,6 +69,7 @@
 | Display the user's details (name, email, phone) | FirebaseDB |
 | Allow user to log out | User |
 | Allow user to delete their account | MyApp |
+| Allow user to update their details |  |
 
 ### Event
 
