@@ -46,46 +46,6 @@
 |------------------|---------------|
 | Perform user-related database operations | Role |
 
-### QRCodeManager
-
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Generate QR codes for each Event | Event, CreateEventDialogFragment | 
-| Return QR Image for display or saving | PosterImageHandler, CreateEventDialogFragment |
-| Decode scanned QR codes and navigate to the Event details| User |
-
-### GeolocationManager
-
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Request device location permissions | User |
-| Store entrant join location in database | EventUtils, Event, User |
-| Check whether geolocation is enabled for an event | Event |
-| Retrieve device location when entrant joins waitlist | EventDetailsActivity, User | 
-
-### EventGeolocation
-
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Store Event geolocation settings | Event, GeoLocationManager |
-| Store whether geolocation requirement is enabled | Event |
-
-### NotificationManager
-
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Send notifications to entrants and organizers | Event, User, NotificationLog |
-| Send chosen/not chosen notifications after lottery draw | EventUtils, Event |
-| Send replacement invitation notification | Event, EventUtils |
-| Send organizer broadcast notifications to waitlist/invited/cancelled users | OrganizerWaitlistActivity, OrganizerDeclinedActivity, OrganizerInvitedActivity |
-
-### NotificationLog
-
-| Responsibilities | Collaborators |
-|------------------|---------------|
-| Store record of all notifications set| NotificationManager, User, Event |
-| Store notification type, recipient, timestamp, and event| AdminNotificationLogsActivity |
-| Allow admins to review notification history | AdminHomeActivity, AdminNotificationLogsActivity |
 
 # Entrant Flow
 
@@ -151,6 +111,49 @@
 |------------------|---------------|
 | Display lottery selection rules | EventsListActivity |
 
+### QRCodeManager
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Generate QR codes for each Event | Event, CreateEventDialogFragment | 
+| Return QR Image for display or saving | PosterImageHandler, CreateEventDialogFragment |
+| Decode scanned QR codes and navigate to the Event details| User |
+
+
+
+### GeolocationManager
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Request device location permissions | User |
+| Store entrant join location in database | EventUtils, Event, User |
+| Check whether geolocation is enabled for an event | Event |
+| Retrieve device location when entrant joins waitlist | EventDetailsActivity, User | 
+
+### EventGeolocation
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Store Event geolocation settings | Event, GeoLocationManager |
+| Store whether geolocation requirement is enabled | Event |
+
+
+### NotificationManager
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Send notifications to entrants and organizers | Event, User, NotificationLog |
+| Send chosen/not chosen notifications after lottery draw | EventUtils, Event |
+| Send replacement invitation notification | Event, EventUtils |
+| Send organizer broadcast notifications to waitlist/invited/cancelled users | OrganizerWaitlistActivity, OrganizerDeclinedActivity, OrganizerInvitedActivity |
+
+### NotificationLog
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Store record of all notifications set| NotificationManager, User, Event |
+| Store notification type, recipient, timestamp, and event| AdminNotificationLogsActivity |
+| Allow admins to review notification history | AdminHomeActivity, AdminNotificationLogsActivity |
 
 
 # Organizer Flow
