@@ -29,6 +29,18 @@
 |------------------|---------------|
 | Store user as a global variable so it can be accessed throughout the app | User, EventsListActivity, AdminHomeActivity, EventDetailsActivity |
 
+### EventUtils
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Perform event-related database operations | Event, User, EntrantListType |
+
+### FirebaseDB
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Perform user-related database operations | Role |
+
 
 # Entrant Flow
 
