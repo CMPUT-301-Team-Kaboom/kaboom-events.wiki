@@ -7,7 +7,7 @@
 | Take in as input user sign up information (name, email, phone, role) | User |
 | Store device ID | User |
 | Add a user to the database | User |
-| Direct user to their appropriate home page upon successful sign up | User, AdminHomeActivity, EventsList Activity |
+| Direct user to their appropriate home page upon successful sign up | User, HomeActivity, EventsList Activity |
 
 ### LogInActivity 
 | Responsibilities | Collaborators |
@@ -97,6 +97,7 @@
 | Allow user to log out | User |
 | Allow user to delete their account | MyApp |
 | Allow user to update their details |  |
+| Allow user to opt out of notifications | NotificationManager |
 
 ### Event
 
@@ -145,6 +146,13 @@
 | Send replacement invitation notification | Event, EventUtils |
 | Send organizer broadcast notifications to waitlist/invited/cancelled users | OrganizerWaitlistActivity, OrganizerDeclinedActivity, OrganizerInvitedActivity |
 
+### NotificationLog
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Store record of all notifications set| NotificationManager, User, Event |
+| Store notification type, recipient, timestamp, and event| AdminNotificationLogsActivity |
+| Allow admins to review notification history | AdminHomeActivity, AdminNotificationLogsActivity |
 
 # Organizer Flow
 
@@ -277,3 +285,10 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Store a path to an image url | PosterImageHandler, AdminImagesActivity, AdminImagesArrayAdapter |
+
+###AdminNoftificationLogsActivity
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Fetch all Notificiation Logs | NotificationLog |
+| Display Notification Logs for admin views | AdminHomeActivity |
