@@ -13,13 +13,14 @@ Team talked about progress over the previous week and laid out steps to be compl
 ## Updates:
 ### Ben
 Completed:
-- UI for Registration and Event details activities as well as shallow event creation fragment
+- UI for Registration and Event details activities as well as shallow event creation fragment (related to Issue #48)
 - UI Templates for project wide reusability
-- Java code for Event details, Shallow event creation and connecting event list with event Details
-- PR Reviews  
+- Java code for Event details, Shallow event creation and connecting event list with event Details (related to Issues #21, #25)
+- PR Reviews
+- Issues closed: #48, #21, #25
 Blockers: n/a  
 Working on next:
-- finishing event details functionality
+- finishing event details functionality (related to #15, #21, #25)
 
 ### Kevin
 Completed:
@@ -86,6 +87,7 @@ Completed:
 - Button actions for EventDetailsActivity
 - Event Creation db integration
 - PR reviews
+- 
 Blockers: n/a
 Working on Next:
 - Lottery code
