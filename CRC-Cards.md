@@ -125,7 +125,7 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Take in as input details of an event (name, organizer, draw date, registration period, attendees, waitlist, tags, description, poster)  | N/A |
+| Take in as input details of an event (name, organizer, draw date, registration period, attendees, waitlist, tags, description, poster) to update the database with | Event, EventUtils |
 
 ### OrganizerWaitlistActivity
 
