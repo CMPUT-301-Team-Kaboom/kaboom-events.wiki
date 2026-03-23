@@ -182,7 +182,8 @@ Working on next:
 # Week 4 Meeting March 17
 
 ## Discussion
-TBD
+Planning assignments for Week 5 and discussion on team improvements for Project Part 4  
+Project Part 3 demo with Mentor TA
 
 ## Updates
 
@@ -194,6 +195,8 @@ Completed:
 - Event Filtering by Tags and Enrollment status (#4)
 - DB integration for Entrant joining/leaving waitlist (#1, #2)
 - Updated UI elements and information for event guidelines (#16)
+- Refactored package hierarchy
+- Refactored entrant primary button behaviour
 - Closed Issues:
  #4: US 01.01.04: Entrant filter events list (co-closed with Elizabeth)
 
@@ -203,3 +206,55 @@ Completed:
 - US 02.06.01: Organizer view invited entrants
 - US 02.06.03: Organizer see final enrolled entrants
 - US 02.06.02: Organizer list of cancelled entrants
+- Unit Tests
+Blockers:
+- Figuring out Mockito and how to stub nested tasks
+Working on next:
+US 02.08.02: Organizer comment on own events
+US 01.08.02: Entrant view comments on event
+US 01.08.01: Entrant comment on event
+
+### Elizabeth 
+Completed: 
+- US 01.01.04: Filtering of events (with Ben)
+- Update part of UML
+- Update most CRC
+Blockers:
+- Didn’t have time to get all filtering functionality working myself
+Working on Next:
+- US 01.0.1.05 and US 01.01.06: Updating filtering for the new requirements
+- Test updated filtering
+
+### Alyssa
+Completed:
+- Intent testing
+- UI storyboard 
+Next:
+- QR Codes (finally)
+- Co-organizers on event
+
+
+###Kevin
+Completed: 
+- Admin notifications list
+Next:
+- All of notifications user stories from second half
+
+# Project Part 4
+# Week 4 Meeting March 24
+
+## Discussion
+TBD
+
+## Updates over previous work week
+
+### Ben 
+Completed:
+- US 02.05.02 Sampling waitlist for event creation
+- US 02.01.02 Private event creation
+- US 01.06.02 Entrant sign up for an event
+- US 01.05.02 Entrant accept invitation when chosen
+- US 01.05.03 Entrant decline invitation
+- #155 Database utilities refactor
+- Updated UI to show drawDate
+- Authentication methods
