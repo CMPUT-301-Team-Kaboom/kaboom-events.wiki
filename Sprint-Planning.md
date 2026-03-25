@@ -258,3 +258,54 @@ Completed:
 - #155 Database utilities refactor
 - Updated UI to show drawDate
 - Authentication methods
+
+### Kevin
+Completed:
+- All of notifications
+Next:
+- Make alyssa do the rest ( :( - alyssa)
+- Jk im not evil i will collaborate
+
+
+### Ashley
+Completed:
+- US 02.08.02: Organizer comment on own events
+- US 01.08.02: Entrant view comments on event
+- US 01.08.01: Entrant comment on event
+Blockers:
+- None
+Working on Next:
+- US 02.06.05: Organizer export list of entrants to CSV
+- US 02.06.04: Organizer cancel entrants that didn't sign up
+
+### Anna 
+Completed: 
+- US 02.02.0: Organizer Map of entrants
+Working on Next: 
+- Bugs
+- WOW factor
+- US 02.02.03: Organizer Toggle geolocation requirement
+
+### Elizabeth
+Completed: 
+- US 01.01.05 and US 01.01.06: Updated filtering to match new user stories.
+- Wrote test cases for the filtering
+- US 01.02.03: Started entrant event history.
+Blockers:
+- None
+Working on Next:
+- US 01.02.03: Finish entrant event history.
+- Test entrant event history.
+- Bugs
+
+
+### Alyssa
+Completed:
+- US 02.01.01 As an organizer I want to create a new public event and generate a unique promotional QR code that links to the event description and event poster in the app.
+- Fix tags in edit events
+Next
+- Fix edit events to refresh
+- Finish co-organizer (organizer add co-organizer)
+- US 02.09.01 As an organizer, I want to assign an entrant as a co-organizer for my event, which prevents them from joining the entrant pool for that event.
+- device id -> add guard for relevant entrant given organizer id
+- Add QR to db (create upon creation of public event)
