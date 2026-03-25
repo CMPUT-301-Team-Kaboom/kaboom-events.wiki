@@ -244,7 +244,7 @@ Next:
 # Week 5 Meeting March 24
 
 ## Discussion
-TBD
+Outlined work for the next week; goal to complete app code and functionality by next Tuesday.
 
 ## Updates over previous work week
 
