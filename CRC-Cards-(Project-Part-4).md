@@ -14,7 +14,7 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Allows a registering admin to enter a passkey to register |  |
+| Allows a registering admin to enter a passkey to register | RegistrationActivity |
 
 ### LogInActivity 
 | Responsibilities | Collaborators |
