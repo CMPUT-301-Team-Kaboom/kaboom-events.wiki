@@ -3,7 +3,7 @@ Each week covers what team members worked on and completed in the previous week.
 # Week 1 Meeting Feb 24
 Attendance: Anna, Ash, Ben, Liz, Kevin
 
-## Discussion
+## Discussion:
 Team discussed outcome of Project Part 2 and began planning upcoming work for Project Part 3. User stories were divided for each team member with goals set for the next week and further for Project Part 3.
 
 
@@ -219,8 +219,10 @@ Completed:
 - US 01.01.04: Filtering of events (with Ben)
 - Update part of UML
 - Update most CRC
+
 Blockers:
 - Didn’t have time to get all filtering functionality working myself
+
 Working on Next:
 - US 01.0.1.05 and US 01.01.06: Updating filtering for the new requirements
 - Test updated filtering
@@ -234,7 +236,7 @@ Next:
 - Co-organizers on event
 
 
-###Kevin
+### Kevin
 Completed: 
 - Admin notifications list
 Next:
@@ -262,6 +264,7 @@ Completed:
 ### Kevin
 Completed:
 - All of notifications
+
 Next:
 - Make alyssa do the rest ( :( - alyssa)
 - Jk im not evil i will collaborate
@@ -272,8 +275,10 @@ Completed:
 - US 02.08.02: Organizer comment on own events
 - US 01.08.02: Entrant view comments on event
 - US 01.08.01: Entrant comment on event
+
 Blockers:
 - None
+
 Working on Next:
 - US 02.06.05: Organizer export list of entrants to CSV
 - US 02.06.04: Organizer cancel entrants that didn't sign up
@@ -281,6 +286,7 @@ Working on Next:
 ### Anna 
 Completed: 
 - US 02.02.0: Organizer Map of entrants
+
 Working on Next: 
 - Bugs
 - WOW factor
@@ -291,18 +297,20 @@ Completed:
 - US 01.01.05 and US 01.01.06: Updated filtering to match new user stories.
 - Wrote test cases for the filtering
 - US 01.02.03: Started entrant event history.
+
 Blockers:
 - None
+
 Working on Next:
 - US 01.02.03: Finish entrant event history.
 - Test entrant event history.
 - Bugs
 
-
 ### Alyssa
 Completed:
 - US 02.01.01 As an organizer I want to create a new public event and generate a unique promotional QR code that links to the event description and event poster in the app.
 - Fix tags in edit events
+
 Next
 - Fix edit events to refresh
 - Finish co-organizer (organizer add co-organizer)
