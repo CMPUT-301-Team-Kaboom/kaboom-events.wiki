@@ -26,7 +26,7 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Store event details (id, name, organizer, draw date, registration period, attendees, waitlist, tags, description, poster) | EventDetailsActivity, EventArrayAdapter, EventsListFragment |
+| Store event details (id, name, organizer, start date, registration period, attendees, waitlist, tags, description, poster) | EventDetailsActivity, EventArrayAdapter, EventsListFragment |
 
 ### User
 
@@ -86,8 +86,8 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Display info buttons | CriteriaAppGuideActivity |
-| Accept filters to pass along | FilterEventsDialogFragment, FilterEventsDialogFragment |
-| Display scan QR, profile, and notification buttons | EntrantSettingsActivity |
+| Accept filters to pass along | FilterEventsDialogFragment, EventsListFragment |
+| Display scan QR, profile, and notification buttons | EntrantSettingsActivity, NotificationsListActivity |
 | Display create event button if user is organizer or filter tabs if user is entrant | User, CreateEventDialogFragment |
 | Display events from the database according to user role | User, EventsListFragment |
 
@@ -104,22 +104,22 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Display events as list items with organizer, name, draw date, attendees | Event, EventsListFragment |
+| Display events as list items with organizer, name, start date, attendees and if tab is set to History display an entrant's status for the event  | Event, EventsListFragment |
 
 ### EventDetailsActivity
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Display details (organizer, name, draw date, registration period, attendees count, tags, description) | Event |
+| Display details (organizer, name, start date, registration period, attendees count, tags, description) | Event |
 | Display control options based on user role and status (entrant can join or leave waitlist, organizer can view waitlist or edit their event) | User,  OrganizerWaitlistActivity, EditEventActivity, |
 
 ### FilterEventsDialogFragment
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Take as input filters (name, status, tags, registration dates, draw date) from user for events | User, Event |
+| Take as input a filter (name, status, tags, registration dates, start date) from user for events | Event, EventsFilter |
 | Allow the removal of previously set filters | EventsListActivity |
-| Pass filters along | EventsListActivity |
+| Pass filters along | EventsListActivity, EventsFilter |
 
 ### EntrantSettingsActivity
 
@@ -194,21 +194,21 @@
 | Displays the full notification window | NotificationsListActivity |
 | Allows entrants to go to the event for which the notification was sent | EventDetailsActivity |
 
-# Organizer Flow
 
+# Organizer Flow
 
 ### CreateEventDialogFragment
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Take as input event details (name, registration period, draw date, attendee limit, privacy)  | Event |
+| Take as input event details (name, registration period, start date, attendee limit, privacy)  | Event |
 | Create an event from the details and store it in the database | Event, EventUtils |
 
 ### EditEventActivity
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Take in as input details of an event (name, organizer, draw date, registration period, attendees, waitlist, tags, description, poster) | Event, PosterImageHandler |
+| Take in as input details of an event (name, organizer, start date, registration period, attendees, waitlist, tags, description, poster) | Event, PosterImageHandler |
 | Update event in database | EventUtils |
 | Allows organizers to add a co-organizer to an event |  |
 
@@ -219,6 +219,7 @@
 | Fetch an organizer's event's waitlist info  | OrganizerEntrantListAdapter, EventDetailsActivity |
 | Display an organizer's event's waitlist info  | OrganizerEntrantListAdapter |
 | Allows organizer to send notifications to entrants on waitlist | CreateNotificationDialogFragment |
+| Allows organizer to send notifications to entrants to join the event if it is private | OrganizerPrivateInvitationsActivity |
 
 ### OrganizerInvitedActivity
 
