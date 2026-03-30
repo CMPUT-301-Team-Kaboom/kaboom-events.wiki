@@ -117,7 +117,7 @@
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
-| Take as input a filter (name, status, tags, registration dates, start date) from user for events | Event, EventsFilter |
+| Take as input a filter (name, status, tags, registration dates, start date) from user for events | User, Event, EventsFilter |
 | Allow the removal of previously set filters | EventsListActivity |
 | Pass filters along | EventsListActivity, EventsFilter |
 
