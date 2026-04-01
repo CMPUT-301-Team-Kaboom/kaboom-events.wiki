@@ -318,7 +318,7 @@ Next
 - device id -> add guard for relevant entrant given organizer id
 - Add QR to db (create upon creation of public event)
 
-# Week 6 Meeting March 30
+# Week 6 Meeting March 31
 
 ## Discussion
 Discussed work completed over the past week, did tests of all user stories, planned and began rehearsal of presentation
