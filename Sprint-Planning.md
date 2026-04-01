@@ -317,3 +317,16 @@ Next
 - US 02.09.01 As an organizer, I want to assign an entrant as a co-organizer for my event, which prevents them from joining the entrant pool for that event.
 - device id -> add guard for relevant entrant given organizer id
 - Add QR to db (create upon creation of public event)
+
+# Week 6 Meeting March 30
+
+## Discussion
+Discussed work completed over the past week, did tests of all user stories, planned and began rehearsal of presentation
+
+## Updates over previous work week
+
+### Ben 
+- Cleaned up EventDetailsUI
+- fixed Admin EventDetails activity buttons
+- co-completed with e-seto US 01.05.07: Entrant accept/decline private event invitation
+
