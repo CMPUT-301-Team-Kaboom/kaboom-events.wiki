@@ -59,17 +59,17 @@ Entrant Events Screen: This UI displays a list of all events, showing the organi
 Entrant Sort/Filter Events Fragment: This UI shows fields for the user to sort and filter events on, including searching names, filtering based on enrollment status, adding tags, searching by registration period, or by draw date. Buttons at the bottom allow the user to clear filters or confirm the search.
 
 
-<img width="229" height="411" alt="image" src="https://github.com/user-attachments/assets/a09a4732-0e87-4edd-a8e2-a55ca21b6a85" />
+<img width="431" height="958" alt="image" src="https://github.com/user-attachments/assets/50e8d738-8f69-4895-8082-cfbe962738c1" />
 
 Entrant Notifications Screen: This UI shows a list of all notifications received by the entrant, with the relevant event and organizer names, as well as a notification text and the profile of the organizer. A back button at the top brings the user back to the events feed.
 
 
-<img width="230" height="409" alt="image" src="https://github.com/user-attachments/assets/4a881a13-1c20-4797-a05a-44d5aa28abb9" />
+<img width="423" height="931" alt="image" src="https://github.com/user-attachments/assets/96cac9e2-b46e-4204-8754-d4226e5603b9" />
 
 Entrant Notification Fragment: This UI shows a fragment resulting from clicking on a notification, displaying the event, organizer, and notification text. A back button in the top left brings the user back to their notification list.
 
 
-<img width="334" height="747" alt="Screenshot 2026-03-13 151618" src="https://github.com/user-attachments/assets/5e0c9238-2569-465f-bebc-1f723197f4a7" />
+<img width="410" height="929" alt="image" src="https://github.com/user-attachments/assets/1bc7dd16-b5ff-4f7d-92af-a0ee13838a66" />
 
 Entrant App Guide Screen: This UI shows a series of text boxes containing application information, including explanations of the lottery system as well as rules and regulations. A back button at the top brings the user back to their event feed.
 
