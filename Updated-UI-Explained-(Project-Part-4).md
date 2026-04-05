@@ -54,7 +54,7 @@ Admin Comments Screen: This UI displays all comments for a specific event, with 
 
 *ENTRANT-SPECIFIC*
 
-<img width="331" height="744" alt="Screenshot 2026-03-13 151643" src="https://github.com/user-attachments/assets/629259aa-426d-4e0d-9e63-378552fb6c67" />
+<img width="429" height="972" alt="image" src="https://github.com/user-attachments/assets/13ae3842-1846-44ba-bcf2-12164d245e0d" />
 
 Entrant Events Screen: This UI displays a list of all events, showing the organizer, image, name, draw date, and attendee number. It also shows buttons at the top to navigate to the app information screen, or to sort and filter events by specific criteria. A bar at the top allows entrants to select between available, waitlisted, enrolled, declined, and historical events. A bottom bar allows the entrant to navigate to a QR code scanning screen, their profile, or a notifications screen.
 
