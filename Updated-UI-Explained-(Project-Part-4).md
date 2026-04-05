@@ -37,12 +37,12 @@ Admin Entrant List Screen: This UI shows a list of all entrants containing their
 Admin Organizer List Screen: This UI shows a list of all organizers, including their profile picture, full name, and email, as well as being able to click on a "Notifications" button to navigate to a screen showing all notifications sent by said organizer. Red buttons on each organizer allow for deletions. A back button at the top brings the user back to the home screen.
 
 
-<img width="229" height="411" alt="image" src="https://github.com/user-attachments/assets/4af50e3a-360b-4550-b55c-9ce6e10b931c" />
+<img width="449" height="1032" alt="image" src="https://github.com/user-attachments/assets/71ba2c38-aa7e-49e7-a780-07e3baffa236" />
 
 Admin Notifications List Screen: This UI shows a list of all notifications sent out by a specific organizer, named at the top. Each notification is listed with its relevant event, the notification text, the date, as well as a delete button for deletions. A back button at the top brings the user back to the organizer list screen.
 
 
-<img width="411" height="938" alt="Screenshot 2026-03-13 151506" src="https://github.com/user-attachments/assets/40ebbbe2-bc73-494e-8a2a-09aca72a6b99" />
+<img width="411" height="914" alt="image" src="https://github.com/user-attachments/assets/b04f04ab-23fd-4e7b-8322-5e10fe3031eb" />
 
 Admin Images List Screen: This UI displays all event images that have been uploaded by organizers, with a red button in the top right of each event for deletions. A back button at the top brings the user back to the home screen.
 
