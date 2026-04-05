@@ -268,6 +268,12 @@
 | Displays entrants that organizer can invite to private event |  |
 | Allows organizers to invite entrants to a private event | OrganizerPrivateInvitationsActivity |
 
+### CreateNotificationDialogFragment
+
+| Responsibilities | Collaborators |
+|------------------|---------------|
+| Take as input text to send to an entrant as a notification | User, Event, OrganizerPrivateInvitationsActivity, OrganizerWaitlistActivity, OrganizerDeclinedActivity, OrganizerEnrolledActivity, OrganizerInvitedActivity |
+
 ### MapActivity
 
 | Responsibilities | Collaborators |
@@ -331,13 +337,14 @@
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Display the images stored in the database | ImageArrayAdapter |
-| Allow deletion of the images stored in the database | PosterImageHandler |
 
-### AdminImagesArrayAdapter
+### AdminImagesAdapter
 
 | Responsibilities | Collaborators |
 |------------------|---------------|
 | Display poster images in a grid | Image, AdminImagesActivity |
+
+| Allow deletion of the images stored in the database | PosterImageHandler |
 
 ### AdminNotificationsActivity
 
