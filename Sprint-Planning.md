@@ -341,3 +341,10 @@ Discussed work completed over the past week, did tests of all user stories, plan
 - US 02.01.03: Allow searching for entrants and sending private invites
 - US 01.05.07: Entrant accept/decline private event invitation (with Ben)
 - Partially updated CRC cards
+
+### Alyssa
+- US 02.01.02: No QR code for private events
+- US 01.06.01: Entrant view event details by scanning QR code
+- US 02.09.01: Refined co-organizer functionality
+- Bug fixes
+- Partially updated UI flowchart & UI explained page
