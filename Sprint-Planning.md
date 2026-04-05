@@ -335,3 +335,9 @@ Discussed work completed over the past week, did tests of all user stories, plan
 - US 02.06.04: Organizer cancel entrants that didn't sign up
 - Updated UML diagram
 - Partially updated CRC cards
+
+### Elizabeth
+- US 01.02.03: Finish entrant event history
+- US 02.01.03: Allow searching for entrants and sending private invites
+- US 01.05.07: Entrant accept/decline private event invitation (with Ben)
+- Partially updated CRC cards
