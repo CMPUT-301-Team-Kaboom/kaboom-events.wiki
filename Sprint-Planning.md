@@ -330,3 +330,8 @@ Discussed work completed over the past week, did tests of all user stories, plan
 - fixed Admin EventDetails activity buttons
 - co-completed with e-seto US 01.05.07: Entrant accept/decline private event invitation
 
+### Ashley
+- US 02.06.05: Organizer export list of entrants to CSV
+- US 02.06.04: Organizer cancel entrants that didn't sign up
+- Updated UML diagram
+- Partially updated CRC cards
